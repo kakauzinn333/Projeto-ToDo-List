@@ -1,0 +1,216 @@
+/* ======== Estilo Geral ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background-color: #f3f8ff; /* Fundo Branco Azulado/Suave */
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  color: #002b50;
+}
+
+/* ======== Container Principal ======== */
+.container {
+  background: #ffffff;
+  width: 90%;
+  max-width: 850px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 5px 20px rgba(0, 84, 184, 0.15);
+  border-top: 7px solid #0077ff;
+  transition: 0.2s;
+}
+
+.container:hover {
+  transform: scale(1.01);
+}
+
+/* ======== Título ======== */
+h1 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #004e9a;
+}
+
+/* ======== Navegação (Botões) ======== */
+.navigation {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.navigation button {
+  background-color: #0077ff;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.navigation button:hover {
+  background-color: #005fcc;
+  transform: scale(1.05);
+}
+
+/* ======== Formulário ======== */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+label {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+input {
+  padding: 10px;
+  border: 2px solid #bcd9ff;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: 0.2s;
+  outline: none;
+  background: #ffffff;
+}
+
+input:focus {
+  border-color: #0077ff;
+  box-shadow: 0px 0px 6px rgba(0, 119, 255, 0.3);
+}
+
+.form button {
+  margin-top: 10px;
+  background-color: #00a6ff;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background-color: #0084cc;
+}
+
+/* ======== Lista de Consultas ======== */
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* ======== Cartões ======== */
+.card {
+  background: #ffffff;
+  padding: 18px;
+  border-radius: 10px;
+  border-left: 6px solid #0077ff;
+  box-shadow: 0px 4px 12px rgba(0, 88, 189, 0.1);
+  transition: 0.25s;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.card p {
+  font-size: 15px;
+  margin: 3px 0;
+}
+
+strong {
+  color: #0051b3;
+}
+
+/* ======== Botões de Ação ======== */
+.acoes {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.editar,
+.excluir {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.25s;
+  font-size: 14px;
+}
+
+/* Botão Editar */
+.editar {
+  background-color: #0091ff;
+  color: white;
+}
+
+.editar:hover {
+  background-color: #0070cc;
+  transform: scale(1.05);
+}
+
+/* Botão Excluir */
+.excluir {
+  background-color: #ff3a3a;
+  color: white;
+}
+
+.excluir:hover {
+  background-color: #d62e2e;
+  transform: scale(1.05);
+}
+
+/* Mensagem caso não houver consultas */
+.vazio {
+  text-align: center;
+  font-size: 16px;
+  opacity: 0.8;
+}
+/* ======== CONSULTA CONCLUÍDA ======== */
+
+.card.concluida {
+  border-left: 6px solid #28c76f; /* Verde de conclusão */
+  background-color: #eafaf1; /* Leve verde pálido */
+  opacity: 0.85;
+  transition: 0.3s;
+}
+
+.card.concluida:hover {
+  transform: scale(1.02);
+  opacity: 1;
+}
+
+/* Risco no texto e cor mais suave */
+.card.concluida p {
+  text-decoration: line-through;
+  color: #2b7a47;
+}
+
+/* Botão alternador de concluído */
+.concluir {
+  background-color: #28c76f;
+  color: white;
+  font-weight: bold;
+}
+
+.concluir:hover {
+  background-color: #1fa65c;
+  transform: scale(1.06);
+}

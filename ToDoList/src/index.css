@@ -1,0 +1,131 @@
+/* ==== RESET DO SITE ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ==== CONTAINER PRINCIPAL ==== */
+body {
+  background-color: #1c1c1c; /* Fundo cinza carvão */
+  color: #e6e6e6;
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+}
+
+/* ==== TÍTULO ==== */
+h1 {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+/* ==== CARD DE AGENDAMENTO ==== */
+.app-box {
+  width: 100%;
+  max-width: 450px;
+  background-color: #2a2a2a;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #555;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.4);
+}
+
+.app-box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  background: #3a3a3a;
+  border: 1px solid #666;
+  color: #f1f1f1;
+  outline: none;
+}
+
+.app-box input:focus {
+  border-color: #ccc;
+}
+
+/* ==== BOTÃO PRINCIPAL ==== */
+.app-box button {
+  width: 100%;
+  padding: 14px;
+  background-color: #3f3f3f;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.app-box button:hover {
+  background-color: #6a6a6a;
+}
+
+/* ==== LISTA DE CONSULTAS ==== */
+.appointments-list {
+  margin-top: 28px;
+  max-width: 450px;
+  width: 100%;
+  list-style: none;
+}
+
+/* ==== ITEM INDIVIDUAL ==== */
+.app-item {
+  background-color: #292929;
+  border: 1px solid #555;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.app-item:hover {
+  background-color: #333;
+}
+
+/* ==== TEXTO DO AGENDAMENTO ==== */
+.app-info p:first-child {
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.app-info p:last-child {
+  font-size: 14px;
+  color: #b5b5b5;
+}
+
+/* ==== BOTÕES DE AÇÃO (EDITAR & EXCLUIR) ==== */
+.app-actions button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 15px;
+  margin-left: 10px;
+  transition: 0.3s;
+}
+
+.app-actions .edit {
+  color: #ffd54f;
+}
+
+.app-actions .edit:hover {
+  color: #ffeb99;
+}
+
+.app-actions .delete {
+  color: #ff5c5c;
+}
+
+.app-actions .delete:hover {
+  color: #ff9999;
+}
